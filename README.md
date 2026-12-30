@@ -17,5 +17,3 @@ Final project for the GRC Bootcamp: a PCI DSS v4.0 assessment of **TrendStyle Re
 - No EDR, SAST/SCA or quarterly ASV scans
 - No internal network segmentation
 
-## Report
-[View the full report](GRC_Bootcamp_organized.pdf)
